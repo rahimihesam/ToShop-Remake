@@ -14,7 +14,7 @@ export default function HeroCarousel({ slides, interval = 5000 }) {
   }, [paused, slides.length, interval])
 
   const arrow =
-    'absolute top-1/2 grid size-11 -translate-y-1/2 place-items-center rounded-full bg-white/80 text-green-800 shadow transition hover:bg-white'
+    'absolute top-1/2 grid size-11 -translate-y-1/2 place-items-center rounded-full bg-white/80 text-yellow-800 shadow transition hover:bg-white'
 
   return (
     <section

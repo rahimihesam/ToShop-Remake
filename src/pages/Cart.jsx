@@ -23,7 +23,8 @@ export default function Cart() {
 
   const applyCode = (e) => {
     e.preventDefault()
-    const found = site.discountCodes.find((c) => c.code.toLowerCase() === codeInput.trim().toLowerCase())
+    const managed = loadJSON('toshop-coupons', []).find((c) => c.active && c.uses > 0 && c.code.toLowerCase() === codeInput.trim().toLowerCase())
+    const found = managed || site.discountCodes.find((c) => c.code.toLowerCase() === codeInput.trim().toLowerCase())
     setCoupon(found || null)
     setCodeError(found ? '' : 'کد تخفیف معتبر نیست.')
   }
@@ -31,7 +32,8 @@ export default function Cart() {
   const checkout = () => {
     if (!user) return navigate('/login')
     const id = Date.now().toString().slice(-8)
-    const order = { id, email: user.email, items: items.map((l) => ({ id: l.id, qty: l.qty })), total, shipping: shippingId, date: new Date().toISOString() }
+    const order = { id: `TS-${id}`, email: user.email, customer: user.name, items: items.map((l) => ({ id: l.id, qty: l.qty })), itemsCount: count, total, shipping: shippingId, status: 'در حال پردازش', date: new Date().toISOString(), coupon: coupon?.code || null }
+    if (coupon?.id) saveJSON('toshop-coupons', loadJSON('toshop-coupons', []).map((c) => c.id === coupon.id ? { ...c, uses: Math.max(0, c.uses - 1) } : c))
     saveJSON('toshop-orders', [...loadJSON('toshop-orders', []), order])
     clear()
     setOrderId(id)
@@ -41,7 +43,7 @@ export default function Cart() {
     return (
       <Container className="py-20 text-center">
         <div className="mx-auto max-w-md rounded-3xl bg-white p-10 shadow-sm">
-          <div className="mx-auto mb-4 grid size-16 place-items-center rounded-full bg-green-100 text-green-700"><Icon name="check" className="size-8" /></div>
+          <div className="mx-auto mb-4 grid size-16 place-items-center rounded-full bg-yellow-100 text-yellow-700"><Icon name="check" className="size-8" /></div>
           <h1 className="font-display text-3xl">سفارش شما ثبت شد</h1>
           <p className="mt-2 text-slate-500">شماره سفارش: <bdi>{num(orderId)}</bdi></p>
           <Button to="/" className="mt-6">بازگشت به فروشگاه</Button>
@@ -67,7 +69,7 @@ export default function Cart() {
             <li key={id} className="flex items-center gap-4 rounded-3xl bg-white p-4 shadow-sm">
               <img src={product.image} alt="" className="size-20 rounded-2xl bg-white object-contain" />
               <div className="min-w-0 flex-1">
-                <Link to={product.hidden ? '/assemble' : `/product/${product.slug}`} className="line-clamp-2 font-bold hover:text-green-700">{product.name}</Link>
+                <Link to={product.hidden ? '/assemble' : `/product/${product.slug}`} className="line-clamp-2 font-bold hover:text-yellow-700">{product.name}</Link>
                 <p className="mt-1 text-sm text-slate-500">{toman(product.price)}</p>
               </div>
               <div className="flex items-center overflow-hidden rounded-full border border-slate-300 print:hidden">
@@ -86,9 +88,9 @@ export default function Cart() {
             <legend className="mb-2 font-bold">نحوه ارسال</legend>
             <div className="space-y-2 print:hidden">
               {site.shipping.map((s) => (
-                <label key={s.id} className="flex cursor-pointer items-center justify-between rounded-2xl border border-slate-200 px-4 py-3 has-[:checked]:border-green-600 has-[:checked]:bg-green-50">
+                <label key={s.id} className="flex cursor-pointer items-center justify-between rounded-2xl border border-slate-200 px-4 py-3 has-[:checked]:border-yellow-600 has-[:checked]:bg-yellow-50">
                   <span className="flex items-center gap-2">
-                    <input type="radio" name="shipping" className="accent-green-700" checked={shippingId === s.id} onChange={() => setShippingId(s.id)} />
+                    <input type="radio" name="shipping" className="accent-yellow-700" checked={shippingId === s.id} onChange={() => setShippingId(s.id)} />
                     {s.label}
                   </span>
                   {s.price > 0 && <span className="text-sm">{toman(s.price)}</span>}
@@ -106,9 +108,9 @@ export default function Cart() {
 
           <dl className="space-y-2 border-t border-slate-100 pt-4 text-sm">
             <div className="flex justify-between"><dt>جمع کالاها</dt><dd>{toman(subtotal)}</dd></div>
-            {discount > 0 && <div className="flex justify-between text-green-700"><dt>تخفیف ({num(coupon.percent)}٪)</dt><dd>- {toman(discount)}</dd></div>}
+            {discount > 0 && <div className="flex justify-between text-yellow-700"><dt>تخفیف ({num(coupon.percent)}٪)</dt><dd>- {toman(discount)}</dd></div>}
             <div className="flex justify-between"><dt>هزینه ارسال</dt><dd>{shipping.price ? toman(shipping.price) : 'رایگان'}</dd></div>
-            <div className="flex justify-between border-t border-slate-100 pt-3 text-lg font-bold"><dt>جمع کل</dt><dd className="text-green-700">{toman(total)}</dd></div>
+            <div className="flex justify-between border-t border-slate-100 pt-3 text-lg font-bold"><dt>جمع کل</dt><dd className="text-yellow-700">{toman(total)}</dd></div>
           </dl>
 
           <div className="flex flex-col gap-2 print:hidden">

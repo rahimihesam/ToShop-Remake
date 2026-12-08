@@ -1,39 +1,39 @@
 @import "tailwindcss";
-
 @theme {
   --font-sans: "Vazirmatn Variable", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Lalezar", "Vazirmatn Variable", sans-serif;
 }
-
-:root { color-scheme: light; }
+:root { color-scheme: light; --brand: #facc15; --brand-strong: #eab308; }
 html.dark { color-scheme: dark; }
 html { scroll-behavior: smooth; }
-body { margin: 0; min-width: 320px; }
+body { margin: 0; min-width: 320px; background: #fff; }
 button, input, select, textarea { font: inherit; }
 button { cursor: pointer; font-weight: 700; transition-property: color, background-color, border-color, box-shadow, transform, opacity; transition-duration: 180ms; }
-button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #15803d; outline-offset: 2px; }
-
-/* Shared dark palette for the existing Tailwind utility-based pages. */
-html.dark body, html.dark .app-shell { background-color: #0b1220; color: #e2e8f0; }
-html.dark [class~="bg-white"], html.dark [class~="bg-white/95"] { background-color: #172235 !important; }
-html.dark [class~="bg-slate-50"] { background-color: #0b1220 !important; }
-html.dark [class~="bg-slate-100"] { background-color: #202d40 !important; }
-html.dark [class~="bg-green-50"] { background-color: #123326 !important; }
-html.dark [class~="bg-green-100"] { background-color: #174632 !important; }
-html.dark [class~="text-slate-900"], html.dark [class~="text-slate-800"], html.dark [class~="text-slate-700"] { color: #e5edf7 !important; }
-html.dark [class~="text-slate-600"], html.dark [class~="text-slate-500"] { color: #a9b8ca !important; }
-html.dark [class~="border-slate-100"], html.dark [class~="border-slate-200"], html.dark [class~="border-slate-300"] { border-color: #34445a !important; }
-html.dark [class~="divide-slate-100"] > :not([hidden]) ~ :not([hidden]) { border-color: #34445a !important; }
-html.dark input, html.dark textarea, html.dark select { background-color: #111c2d; color: #e5edf7; border-color: #40516a; }
-html.dark input::placeholder, html.dark textarea::placeholder { color: #8495aa; }
-html.dark [class~="hover:bg-slate-100"]:hover { background-color: #26364b !important; }
-html.dark [class~="hover:bg-green-50"]:hover { background-color: #174632 !important; }
-html.dark [class~="bg-white/80"] { background-color: rgb(23 34 53 / .88) !important; color: #d1fae5 !important; }
-html.dark [class~="text-green-700"] { color: #4ade80 !important; }
-html.dark [class~="text-green-800"] { color: #86efac !important; }
-html.dark [class~="bg-green-700"] { background-color: #15803d !important; }
-html.dark [class~="hover:bg-green-800"]:hover { background-color: #166534 !important; }
-html.dark [class~="shadow-sm"], html.dark [class~="shadow-md"], html.dark [class~="shadow-xl"] { --tw-shadow-color: rgb(0 0 0 / .25); }
-html.dark .app-shell > header { background-color: rgb(23 34 53 / .96); }
-html.dark footer { background-color: #080e18; }
-html.dark [class~="bg-black"] { background-color: #05080e !important; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #eab308; outline-offset: 2px; }
+/* Global dark palette: near-black surfaces with consistent yellow accents. */
+html.dark body, html.dark .app-shell { background-color: #090909; color: #f5f5f5; }
+html.dark .app-shell { background-color: #090909 !important; }
+html.dark [class~="bg-white"], html.dark [class~="bg-white/95"], html.dark [class~="bg-white/80"] { background-color: #171717 !important; color: #f5f5f5; }
+html.dark [class~="bg-slate-50"] { background-color: #0b0b0b !important; }
+html.dark [class~="bg-slate-100"] { background-color: #222 !important; }
+html.dark [class~="bg-slate-900"] { background-color: #050505 !important; }
+html.dark [class~="bg-slate-800"] { background-color: #111 !important; }
+html.dark [class~="text-slate-900"], html.dark [class~="text-slate-800"], html.dark [class~="text-slate-700"] { color: #f5f5f5 !important; }
+html.dark [class~="text-slate-600"], html.dark [class~="text-slate-500"] { color: #b3b3b3 !important; }
+html.dark [class~="border-slate-100"], html.dark [class~="border-slate-200"], html.dark [class~="border-slate-300"] { border-color: #343434 !important; }
+html.dark [class~="divide-slate-100"] > :not([hidden]) ~ :not([hidden]) { border-color: #343434 !important; }
+html.dark input, html.dark textarea, html.dark select { background-color: #111 !important; color: #f5f5f5 !important; border-color: #444 !important; }
+html.dark input::placeholder, html.dark textarea::placeholder { color: #888; }
+html.dark [class~="hover:bg-slate-100"]:hover { background-color: #292929 !important; }
+html.dark [class~="hover:bg-yellow-50"]:hover { background-color: #332b08 !important; }
+html.dark [class~="text-yellow-700"], html.dark [class~="text-yellow-800"] { color: #facc15 !important; }
+html.dark [class~="bg-yellow-50"] { background-color: #292208 !important; }
+html.dark [class~="bg-yellow-100"] { background-color: #3a3008 !important; }
+[class~="bg-yellow-700"], [class~="bg-yellow-600"] { background-color: #facc15 !important; color: #090909 !important; }
+[class~="hover:bg-yellow-700"]:hover, [class~="hover:bg-yellow-800"]:hover { background-color: #eab308 !important; color: #090909 !important; }
+html.dark [class~="bg-yellow-400"], html.dark [class~="bg-yellow-500"], html.dark [class~="bg-yellow-600"] { background-color: #facc15 !important; color: #090909 !important; }
+html.dark [class~="hover:bg-yellow-700"]:hover, html.dark [class~="hover:bg-yellow-800"]:hover { background-color: #eab308 !important; }
+html.dark .app-shell > header { background-color: rgb(18 18 18 / .96) !important; }
+html.dark footer { background-color: #050505 !important; }
+html.dark [class~="bg-black"] { background-color: #000 !important; }
+html.dark .shadow-sm, html.dark .shadow-md, html.dark .shadow-xl { --tw-shadow-color: rgb(0 0 0 / .55); }

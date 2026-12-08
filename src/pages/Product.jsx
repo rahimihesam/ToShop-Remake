@@ -30,8 +30,8 @@ export default function Product() {
   return (
     <Container className="py-8">
       <nav className="mb-6 flex flex-wrap items-center gap-2 text-sm text-slate-500" aria-label="مسیر">
-        <Link to="/" className="hover:text-green-700">خانه</Link> /
-        <Link to={`/shop?cat=${product.category}`} className="hover:text-green-700">{category?.name}</Link> /
+        <Link to="/" className="hover:text-yellow-700">خانه</Link> /
+        <Link to={`/shop?cat=${product.category}`} className="hover:text-yellow-700">{category?.name}</Link> /
         <span className="text-slate-800">{product.sub}</span>
       </nav>
 

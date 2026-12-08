@@ -27,10 +27,10 @@ function Modal({ title, onClose, children }) {
 
 function PickCard({ product, selected, onClick, label = 'انتخاب' }) {
   return (
-    <div className={`flex flex-col rounded-2xl border-2 p-3 text-center transition ${selected ? 'border-green-600 bg-green-50' : 'border-slate-200'}`}>
+    <div className={`flex flex-col rounded-2xl border-2 p-3 text-center transition ${selected ? 'border-yellow-600 bg-yellow-50' : 'border-slate-200'}`}>
       <img src={product.image} alt="" className="mx-auto aspect-square w-full object-contain" />
       <p className="mt-2 line-clamp-2 min-h-12 text-sm font-bold">{product.name}</p>
-      <p className="my-2 text-sm text-green-700">{toman(product.price)}</p>
+      <p className="my-2 text-sm text-yellow-700">{toman(product.price)}</p>
       <Button className="mt-auto" variant={selected ? 'primary' : 'outline'} onClick={onClick}>{selected ? 'انتخاب شد' : label}</Button>
     </div>
   )
@@ -92,7 +92,7 @@ export default function Assemble() {
             <Field label="ایمیل" name="email" type="email" required dir="ltr" />
             <Button type="submit">ارسال فرم مشاوره</Button>
           </form>
-          {sent && <p className="mt-3 text-sm text-green-700" role="status">فرم مشاوره ثبت شد.</p>}
+          {sent && <p className="mt-3 text-sm text-yellow-700" role="status">فرم مشاوره ثبت شد.</p>}
         </section>
 
         <SectionTitle title="انتخاب قطعات کامپیوتر" />
@@ -100,20 +100,20 @@ export default function Assemble() {
           {assemble.slots.map((s) => {
             const picked = picks[s.key] && getProduct(picks[s.key])
             return (
-              <div key={s.key} className={`rounded-3xl border-2 bg-white p-4 text-center shadow-sm transition ${picked ? 'border-green-600' : 'border-transparent'}`}>
+              <div key={s.key} className={`rounded-3xl border-2 bg-white p-4 text-center shadow-sm transition ${picked ? 'border-yellow-600' : 'border-transparent'}`}>
                 <button onClick={() => setModal(s.key)} className="block w-full" aria-label={`انتخاب ${s.label}`}>
                   <img src={picked ? picked.image : s.icon} alt="" className={`mx-auto size-24 object-contain ${picked ? '' : 'opacity-80'}`} />
                   <h3 className="mt-2 font-bold">{s.label}</h3>
                   <p className="mt-1 min-h-10 text-sm text-slate-500">{picked ? picked.name : 'هیچ محصولی انتخاب نشده است'}</p>
                 </button>
-                <p className="mt-1 font-bold text-green-700">{toman(picked ? picked.price : 0)}</p>
+                <p className="mt-1 font-bold text-yellow-700">{toman(picked ? picked.price : 0)}</p>
                 {picked && (
                   <button onClick={() => setPicks(({ [s.key]: _, ...rest }) => rest)} className="mt-1 text-sm text-red-600 hover:underline">حذف</button>
                 )}
               </div>
             )
           })}
-          <div className={`rounded-3xl border-2 bg-white p-4 text-center shadow-sm ${gameIds.length ? 'border-green-600' : 'border-transparent'}`}>
+          <div className={`rounded-3xl border-2 bg-white p-4 text-center shadow-sm ${gameIds.length ? 'border-yellow-600' : 'border-transparent'}`}>
             <button onClick={() => setModal('games')} className="block w-full" aria-label="انتخاب بازی">
               <img src="/images/slots/gamepad.png" alt="" className="mx-auto size-24 object-contain" />
               <h3 className="mt-2 font-bold">بازی ها</h3>
@@ -126,13 +126,13 @@ export default function Assemble() {
           <div>
             <h2 className="font-display text-2xl">خدمات توشاپ</h2>
             <label className="mt-3 flex cursor-pointer items-center gap-3">
-              <input type="checkbox" className="size-5 accent-green-700" checked={withService} onChange={(e) => setWithService(e.target.checked)} />
+              <input type="checkbox" className="size-5 accent-yellow-700" checked={withService} onChange={(e) => setWithService(e.target.checked)} />
               <span>اسمبل و نصب ویندوز و درایورها — <b>{toman(service.price)}</b></span>
             </label>
           </div>
           <div className="text-center md:text-end">
             <p className="text-slate-500">قیمت سیستم شما تا این لحظه</p>
-            <p className="my-2 text-3xl font-bold text-green-700" aria-live="polite">{toman(total)}</p>
+            <p className="my-2 text-3xl font-bold text-yellow-700" aria-live="polite">{toman(total)}</p>
             <Button disabled={!ids.length} onClick={() => { addMany(ids); navigate('/cart') }}>افزودن به سبد خرید</Button>
           </div>
         </section>

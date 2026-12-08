@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom'
 
 const base =
-  'inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50'
+  'inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow-600 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50'
 const variants = {
-  primary: 'bg-green-700 text-white hover:bg-green-800',
-  outline: 'border-2 border-green-700 text-green-700 hover:bg-green-700 hover:text-white',
+  primary: 'bg-yellow-400 text-black hover:bg-yellow-500',
+  outline: 'border-2 border-yellow-600 text-yellow-800 hover:bg-yellow-400 hover:text-black',
   dark: 'bg-slate-900 text-white hover:bg-slate-700',
   ghost: 'text-slate-700 hover:bg-slate-100',
   danger: 'text-red-600 hover:bg-red-50',
@@ -30,7 +30,7 @@ export const Field = ({ label, className = '', as: Tag = 'input', ...props }) =>
   <label className={`block text-sm font-medium text-slate-700 ${className}`}>
     {label}
     <Tag
-      className="mt-1 block w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-slate-900 placeholder:text-slate-400 focus:border-green-600 focus:outline-none focus:ring-2 focus:ring-green-600/30"
+      className="mt-1 block w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-slate-900 placeholder:text-slate-400 focus:border-yellow-600 focus:outline-none focus:ring-2 focus:ring-yellow-600/30"
       {...props}
     />
   </label>
