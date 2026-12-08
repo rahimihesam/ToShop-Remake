@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
+import { Moon, Sun } from 'lucide-react'
 import Icon from './Icon'
 import { Container } from './ui'
 import { site, categories } from '../lib/data'
@@ -51,6 +52,7 @@ function SearchDialog({ open, onClose }) {
 
 function Navbar() {
   const [open, setOpen] = useState(false)
+  const [dark, setDark] = useState(() => localStorage.getItem('toshop-theme') === 'dark')
   const [searching, setSearching] = useState(false)
   const { count } = useCart()
   const { user, logout } = useAuth()
@@ -59,6 +61,11 @@ function Navbar() {
   useEffect(() => {
     setOpen(false)
   }, [pathname])
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', dark)
+    localStorage.setItem('toshop-theme', dark ? 'dark' : 'light')
+  }, [dark])
 
   const iconBtn = 'relative grid size-10 place-items-center rounded-full text-slate-700 transition hover:bg-green-50 hover:text-green-700'
 
@@ -92,6 +99,9 @@ function Navbar() {
           <Link to="/contact" className={iconBtn} aria-label="تماس با ما">
             <Icon name="phone" />
           </Link>
+          <button className={iconBtn} onClick={() => setDark((value) => !value)} aria-label={dark ? 'فعال‌کردن حالت روشن' : 'فعال‌کردن حالت تاریک'} title={dark ? 'حالت روشن' : 'حالت تاریک'}>
+            {dark ? <Sun className="size-5" /> : <Moon className="size-5" />}
+          </button>
           <button className={iconBtn} onClick={() => setSearching(true)} aria-label="جستجو">
             <Icon name="search" />
           </button>
@@ -166,7 +176,7 @@ export default function Layout() {
     window.scrollTo(0, 0)
   }, [pathname])
   return (
-    <div className="flex min-h-screen flex-col bg-slate-50 font-sans text-slate-800">
+    <div className="app-shell flex min-h-screen flex-col bg-slate-50 font-sans text-slate-800">
       <Navbar />
       <main className="flex-1">
         <Outlet />

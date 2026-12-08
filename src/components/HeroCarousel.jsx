@@ -38,10 +38,10 @@ export default function HeroCarousel({ slides, interval = 5000 }) {
           </div>
         </Link>
       ))}
-      <button className={`${arrow} end-3`} onClick={() => go(i - 1)} aria-label="اسلاید قبلی">
+      <button className={`${arrow} start-3`} onClick={() => go(i - 1)} aria-label="اسلاید قبلی">
         <Icon name="right" className="size-6" />
       </button>
-      <button className={`${arrow} start-3`} onClick={() => go(i + 1)} aria-label="اسلاید بعدی">
+      <button className={`${arrow} end-3`} onClick={() => go(i + 1)} aria-label="اسلاید بعدی">
         <Icon name="left" className="size-6" />
       </button>
       <div className="absolute inset-x-0 bottom-3 flex justify-center gap-2">
