@@ -1,0 +1,70 @@
+{
+  "slots": [
+    {
+      "key": "case",
+      "label": "کیس",
+      "icon": "/images/slots/case.png",
+      "sub": "کیس"
+    },
+    {
+      "key": "cpu",
+      "label": "پردازنده",
+      "icon": "/images/slots/cpu.png",
+      "sub": "پردازنده"
+    },
+    {
+      "key": "hdd",
+      "label": "هارد دیسک",
+      "icon": "/images/slots/hdd.png",
+      "sub": "هارد دیسک"
+    },
+    {
+      "key": "gpu",
+      "label": "کارت گرافیک",
+      "icon": "/images/slots/gpu.png",
+      "sub": "کارت گرافیک"
+    },
+    {
+      "key": "cooler",
+      "label": "خنک کننده",
+      "icon": "/images/slots/cooler.png",
+      "sub": "خنک کننده"
+    },
+    {
+      "key": "motherboard",
+      "label": "مادربرد",
+      "icon": "/images/slots/motherboard.png",
+      "sub": "مادربرد"
+    },
+    {
+      "key": "psu",
+      "label": "پاور",
+      "icon": "/images/slots/psu.png",
+      "sub": "پاور"
+    },
+    {
+      "key": "ram",
+      "label": "رم",
+      "icon": "/images/slots/ram.png",
+      "sub": "رم"
+    },
+    {
+      "key": "ssd",
+      "label": "اس اس دی",
+      "icon": "/images/slots/ssd.png",
+      "sub": "اس اس دی"
+    }
+  ],
+  "gameIds": [
+    "game-tomb-raider",
+    "game-warzone",
+    "game-fall-guys",
+    "game-dead-rising-4"
+  ],
+  "serviceId": "service-assemble",
+  "systemTypes": [
+    "خانگی",
+    "اداری",
+    "گیمینگ"
+  ]
+}

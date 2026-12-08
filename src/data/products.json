@@ -1,0 +1,575 @@
+[
+  {
+    "id": "case-1",
+    "name": "کیس Green AVA",
+    "price": 1240000,
+    "image": "/images/products/case-1.jpg",
+    "category": "parts",
+    "sub": "کیس",
+    "tags": [],
+    "brand": "Green",
+    "slug": "case-1",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "case-2",
+    "name": "کیس GameMax Starlight",
+    "price": 2350000,
+    "image": "/images/products/case-2.jpg",
+    "category": "parts",
+    "sub": "کیس",
+    "tags": [],
+    "brand": "GameMax",
+    "slug": "case-2",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "case-3",
+    "name": "کیس Green Griffin G2",
+    "price": 2699000,
+    "image": "/images/products/case-3.jpg",
+    "category": "parts",
+    "sub": "کیس",
+    "tags": [],
+    "brand": "Green",
+    "slug": "case-3",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "cpu-1",
+    "name": "پردازنده Intel Core i7 (مدل 1)",
+    "price": 24600000,
+    "image": "/images/products/cpu-1.jpg",
+    "category": "parts",
+    "sub": "پردازنده",
+    "tags": [],
+    "brand": "Intel",
+    "slug": "cpu-1",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "cpu-2",
+    "name": "پردازنده Intel Core i7 (مدل 2)",
+    "price": 15250000,
+    "image": "/images/products/cpu-2.jpg",
+    "category": "parts",
+    "sub": "پردازنده",
+    "tags": [],
+    "brand": "Intel",
+    "slug": "cpu-2",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "cpu-3",
+    "name": "پردازنده Intel Core i5",
+    "price": 4899500,
+    "image": "/images/products/cpu-3.jpg",
+    "category": "parts",
+    "sub": "پردازنده",
+    "tags": [
+      "offer"
+    ],
+    "oldPrice": 9799000,
+    "brand": "Intel",
+    "slug": "cpu-3",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "hdd-1",
+    "name": "هارد دیسک Toshiba P300",
+    "price": 1350000,
+    "image": "/images/products/hdd-1.jpg",
+    "category": "parts",
+    "sub": "هارد دیسک",
+    "tags": [],
+    "brand": "Toshiba",
+    "slug": "hdd-1",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "hdd-2",
+    "name": "هارد دیسک WD Purple 2T",
+    "price": 2115000,
+    "image": "/images/products/hdd-2.jpg",
+    "category": "parts",
+    "sub": "هارد دیسک",
+    "tags": [
+      "offer"
+    ],
+    "oldPrice": 2350000,
+    "brand": "WD",
+    "slug": "hdd-2",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "hdd-3",
+    "name": "هارد دیسک WD Blue 4TB",
+    "price": 4090000,
+    "image": "/images/products/hdd-3.jpg",
+    "category": "parts",
+    "sub": "هارد دیسک",
+    "tags": [],
+    "brand": "WD",
+    "slug": "hdd-3",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "gpu-1",
+    "name": "کارت گرافیک Inno3D GT",
+    "price": 3700000,
+    "image": "/images/products/gpu-1.jpg",
+    "category": "parts",
+    "sub": "کارت گرافیک",
+    "tags": [],
+    "brand": "Inno3D",
+    "slug": "gpu-1",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "gpu-2",
+    "name": "کارت گرافیک Biostar RX",
+    "price": 5990000,
+    "image": "/images/products/gpu-2.jpg",
+    "category": "parts",
+    "sub": "کارت گرافیک",
+    "tags": [],
+    "brand": "Biostar",
+    "slug": "gpu-2",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "gpu-3",
+    "name": "کارت گرافیک Inno3D GTX",
+    "price": 8590000,
+    "image": "/images/products/gpu-3.jpg",
+    "category": "parts",
+    "sub": "کارت گرافیک",
+    "tags": [],
+    "brand": "Inno3D",
+    "slug": "gpu-3",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "cooler-1",
+    "name": "کولر پردازنده Cooler M",
+    "price": 890000,
+    "image": "/images/products/cooler-1.jpg",
+    "category": "parts",
+    "sub": "خنک کننده",
+    "tags": [],
+    "brand": "Cooler Master",
+    "slug": "cooler-1",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "cooler-2",
+    "name": "کولر پردازنده GameMax",
+    "price": 2800000,
+    "image": "/images/products/cooler-2.jpg",
+    "category": "parts",
+    "sub": "خنک کننده",
+    "tags": [],
+    "brand": "GameMax",
+    "slug": "cooler-2",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "motherboard-1",
+    "name": "مادربرد MSI PRO H610M-",
+    "price": 4550000,
+    "image": "/images/products/motherboard-1.jpg",
+    "category": "parts",
+    "sub": "مادربرد",
+    "tags": [],
+    "brand": "MSI",
+    "slug": "motherboard-1",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "motherboard-2",
+    "name": "مادربرد ASUS Prime H61",
+    "price": 5571000,
+    "image": "/images/products/motherboard-2.jpg",
+    "category": "parts",
+    "sub": "مادربرد",
+    "tags": [
+      "offer"
+    ],
+    "oldPrice": 6190000,
+    "brand": "ASUS",
+    "slug": "motherboard-2",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "psu-1",
+    "name": "پاور Gamdias Kratos E1",
+    "price": 1900000,
+    "image": "/images/products/psu-1.jpg",
+    "category": "parts",
+    "sub": "پاور",
+    "tags": [],
+    "brand": "Gamdias",
+    "slug": "psu-1",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "psu-2",
+    "name": "پاور Gamdias Kratos P1",
+    "price": 4290000,
+    "image": "/images/products/psu-2.jpg",
+    "category": "parts",
+    "sub": "پاور",
+    "tags": [],
+    "brand": "Gamdias",
+    "slug": "psu-2",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "ram-1",
+    "name": "رم Corsair VENGEANCE R",
+    "price": 2850000,
+    "image": "/images/products/ram-1.jpg",
+    "category": "parts",
+    "sub": "رم",
+    "tags": [],
+    "brand": "Corsair",
+    "slug": "ram-1",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "ram-2",
+    "name": "رم Corsair Vengeance L",
+    "price": 1135200,
+    "image": "/images/products/ram-2.jpg",
+    "category": "parts",
+    "sub": "رم",
+    "tags": [
+      "offer"
+    ],
+    "oldPrice": 1290000,
+    "brand": "Corsair",
+    "slug": "ram-2",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "ram-3",
+    "name": "رم G.Skill Ripjaws V 1",
+    "price": 2990000,
+    "image": "/images/products/ram-3.jpg",
+    "category": "parts",
+    "sub": "رم",
+    "tags": [],
+    "brand": "G.Skill",
+    "slug": "ram-3",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "ssd-1",
+    "name": "حافظه اس اس دی ADATA X",
+    "price": 870000,
+    "image": "/images/products/ssd-1.jpg",
+    "category": "parts",
+    "sub": "اس اس دی",
+    "tags": [],
+    "brand": "ADATA",
+    "slug": "ssd-1",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "ssd-2",
+    "name": "حافظه اس اس دی Western",
+    "price": 1380000,
+    "image": "/images/products/ssd-2.jpg",
+    "category": "parts",
+    "sub": "اس اس دی",
+    "tags": [],
+    "brand": "Western Digital",
+    "slug": "ssd-2",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "ssd-3",
+    "name": "حافظه اس اس دی SAMSUNG",
+    "price": 3099000,
+    "image": "/images/products/ssd-3.jpg",
+    "category": "parts",
+    "sub": "اس اس دی",
+    "tags": [
+      "fav"
+    ],
+    "brand": "Samsung",
+    "slug": "ssd-3",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "ssd-4",
+    "name": "حافظه اس اس دی WD SN57",
+    "price": 2790000,
+    "image": "/images/products/ssd-4.jpg",
+    "category": "parts",
+    "sub": "اس اس دی",
+    "tags": [],
+    "brand": "WD",
+    "slug": "ssd-4",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "ram-patriot-viper",
+    "name": "رم Patriot Viper RGB 16GB Dual 3600MHz CL17",
+    "price": 3100000,
+    "oldPrice": 3400000,
+    "image": "/images/products/ram-viper.jpg",
+    "category": "parts",
+    "sub": "رم",
+    "brand": "Patriot",
+    "tags": [
+      "popular",
+      "offer"
+    ],
+    "specs": [
+      [
+        "ظرفیت",
+        "16GB (Dual)"
+      ],
+      [
+        "فرکانس",
+        "3600MHz"
+      ],
+      [
+        "تاخیر",
+        "CL17"
+      ],
+      [
+        "نورپردازی",
+        "RGB"
+      ]
+    ],
+    "slug": "ram-patriot-viper",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "gpu-palit-3090ti",
+    "name": "کارت گرافیک Palit RTX 3090 Ti GameRock 24GB",
+    "price": 78000000,
+    "image": "/images/products/gpu-palit.jpg",
+    "category": "parts",
+    "sub": "کارت گرافیک",
+    "brand": "Palit",
+    "tags": [
+      "popular"
+    ],
+    "specs": [
+      [
+        "حافظه",
+        "24GB"
+      ],
+      [
+        "چیپ گرافیکی",
+        "GeForce RTX 3090 Ti"
+      ]
+    ],
+    "samplePrice": true,
+    "slug": "gpu-palit-3090ti",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "cooler-nzxt-x73",
+    "name": "کولر پردازنده NZXT Kraken X73 RGB - Matte Black",
+    "price": 9500000,
+    "image": "/images/products/cooler-nzxt.jpg",
+    "category": "parts",
+    "sub": "خنک کننده",
+    "brand": "NZXT",
+    "tags": [
+      "popular"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "خنک‌کننده مایع"
+      ],
+      [
+        "نورپردازی",
+        "RGB"
+      ]
+    ],
+    "samplePrice": true,
+    "slug": "cooler-nzxt-x73",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "case-mastertech-t500x",
+    "name": "کیس Master Tech T500X Gaming",
+    "price": 3900000,
+    "image": "/images/products/case-mastertech.jpg",
+    "category": "parts",
+    "sub": "کیس",
+    "brand": "Master Tech",
+    "tags": [
+      "popular"
+    ],
+    "samplePrice": true,
+    "slug": "case-mastertech-t500x",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "xbox-series-x",
+    "name": "کنسول بازی Xbox Series X",
+    "price": 24500000,
+    "image": "/images/products/xbox.jpg",
+    "category": "console",
+    "sub": "Xbox",
+    "brand": "Microsoft",
+    "tags": [
+      "fav"
+    ],
+    "samplePrice": true,
+    "slug": "xbox-series-x",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "ps5-digital",
+    "name": "کنسول بازی PlayStation 5 Digital",
+    "price": 22500000,
+    "oldPrice": 30000000,
+    "image": "/images/products/ps5.jpg",
+    "category": "console",
+    "sub": "PlayStation",
+    "brand": "Sony",
+    "tags": [
+      "offer",
+      "fav"
+    ],
+    "slug": "ps5-digital",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "monitor-msi-34",
+    "name": "مانیتور گیمینگ MSI 34 اینچ 144Hz",
+    "price": 16500000,
+    "image": "/images/products/monitor-msi.jpg",
+    "category": "accessories",
+    "sub": "مانیتور",
+    "brand": "MSI",
+    "tags": [
+      "fav"
+    ],
+    "specs": [
+      [
+        "اندازه",
+        "34 اینچ"
+      ],
+      [
+        "نرخ تازه‌سازی",
+        "144Hz"
+      ],
+      [
+        "زمان پاسخ",
+        "1ms"
+      ],
+      [
+        "فناوری",
+        "G-Sync"
+      ]
+    ],
+    "samplePrice": true,
+    "slug": "monitor-msi-34",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "monitor-samsung",
+    "name": "مانیتور SAMSUNG LF24T3",
+    "price": 7690000,
+    "image": "/images/products/monitor-samsung.jpg",
+    "category": "accessories",
+    "sub": "مانیتور",
+    "brand": "Samsung",
+    "tags": [],
+    "slug": "monitor-samsung",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "msi-meg-infinite-x",
+    "name": "کامپیوتر MSI MEG Infinite X 11TD",
+    "price": 95000000,
+    "image": "/images/products/msi-meg.png",
+    "category": "ready-pc",
+    "sub": "گیمینگ",
+    "brand": "MSI",
+    "tags": [
+      "fav"
+    ],
+    "specs": [
+      [
+        "پردازنده",
+        "Intel Core i7-11700KF (3.6GHz)"
+      ],
+      [
+        "حافظه رم",
+        "32GB"
+      ],
+      [
+        "کارت گرافیک",
+        "GeForce RTX 3070 2X GDDR6"
+      ]
+    ],
+    "samplePrice": true,
+    "slug": "msi-meg-infinite-x",
+    "description": "تمامی محصولات توشاپ دارای گارانتی و تضمین کیفیت هستند."
+  },
+  {
+    "id": "game-tomb-raider",
+    "name": "بازی Tomb Raider",
+    "price": 80000,
+    "image": "/images/games/tomb-raider.jpg",
+    "category": "games",
+    "sub": "بازی",
+    "tags": [],
+    "hidden": true,
+    "slug": "game-tomb-raider"
+  },
+  {
+    "id": "game-warzone",
+    "name": "بازی Warzone",
+    "price": 200000,
+    "image": "/images/games/warzone.jpg",
+    "category": "games",
+    "sub": "بازی",
+    "tags": [],
+    "hidden": true,
+    "slug": "game-warzone"
+  },
+  {
+    "id": "game-fall-guys",
+    "name": "بازی Fall Guys",
+    "price": 120000,
+    "image": "/images/games/fall-guys.jpg",
+    "category": "games",
+    "sub": "بازی",
+    "tags": [],
+    "hidden": true,
+    "slug": "game-fall-guys"
+  },
+  {
+    "id": "game-dead-rising-4",
+    "name": "بازی Dead Rising 4",
+    "price": 100000,
+    "image": "/images/games/dead-rising-4.jpg",
+    "category": "games",
+    "sub": "بازی",
+    "tags": [],
+    "hidden": true,
+    "slug": "game-dead-rising-4"
+  },
+  {
+    "id": "service-assemble",
+    "name": "خدمات اسمبل و نصب ویندوز و درایورها",
+    "price": 400000,
+    "image": "/images/slots/gamepad.png",
+    "category": "services",
+    "sub": "خدمات",
+    "tags": [],
+    "hidden": true,
+    "slug": "service-assemble"
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "id": "ready-pc",
+    "name": "کامپیوتر آماده",
+    "image": "/images/products/msi-meg.png",
+    "subs": [
+      "گیمینگ"
+    ]
+  },
+  {
+    "id": "parts",
+    "name": "قطعات کامپیوتر",
+    "image": "/images/products/gpu-palit.jpg",
+    "subs": [
+      "کیس",
+      "پردازنده",
+      "هارد دیسک",
+      "کارت گرافیک",
+      "خنک کننده",
+      "مادربرد",
+      "پاور",
+      "رم",
+      "اس اس دی"
+    ]
+  },
+  {
+    "id": "console",
+    "name": "کنسول بازی",
+    "image": "/images/products/ps5.jpg",
+    "subs": [
+      "PlayStation",
+      "Xbox"
+    ]
+  },
+  {
+    "id": "accessories",
+    "name": "لوازم جانبی",
+    "image": "/images/products/monitor-msi.jpg",
+    "subs": [
+      "مانیتور"
+    ]
+  }
+]

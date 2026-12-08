@@ -1,0 +1,50 @@
+{
+  "name": "توشاپ",
+  "slogan": "شاپی برای تو",
+  "logo": "/images/logo.png",
+  "address": "اصفهان، منطقه ۳، هنرستان خواجه نصیرالدین طوسی",
+  "phone": "031 3781 5453",
+  "email": "toshape@gmail.com",
+  "copyright": "کلیه حقوق این وب‌سایت متعلق به sybogroup است (۲۰۲۳)",
+  "nav": [
+    {
+      "label": "دسته بندی ها",
+      "to": "/shop",
+      "icon": "menu"
+    },
+    {
+      "label": "درباره ما",
+      "to": "/about",
+      "icon": "quote"
+    },
+    {
+      "label": "توشاپ مگ",
+      "to": "/mag",
+      "icon": "newspaper"
+    },
+    {
+      "label": "اسمبل هوشمند",
+      "to": "/assemble",
+      "icon": "cogs"
+    }
+  ],
+  "shipping": [
+    {
+      "id": "post",
+      "label": "پست (رایگان)",
+      "price": 0
+    },
+    {
+      "id": "tipax",
+      "label": "تیپاکس پیشتاز",
+      "price": 78000
+    }
+  ],
+  "discountCodes": [
+    {
+      "code": "TOSHOP10",
+      "percent": 10
+    }
+  ],
+  "freeShippingFrom": 300000
+}

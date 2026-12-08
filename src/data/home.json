@@ -1,0 +1,68 @@
+{
+  "heroSlides": [
+    {
+      "image": "/images/hero/art.jpg",
+      "title": "صندلی‌های گیمینگ",
+      "text": "برای ساعت‌های طولانی بازی",
+      "to": "/shop"
+    },
+    {
+      "image": "/images/hero/assemble.jpg",
+      "title": "سیستم خودتو بساز!",
+      "text": "با اسمبل هوشمند توشاپ",
+      "to": "/assemble"
+    },
+    {
+      "image": "/images/hero/pc-lineup.webp",
+      "title": "کامپیوترهای گیمینگ",
+      "text": "قدرتمندترین سیستم‌ها",
+      "to": "/shop?cat=ready-pc"
+    },
+    {
+      "image": "/images/hero/setup.jpg",
+      "title": "توشاپ مگ",
+      "text": "نقد و بررسی جدیدترین محصولات",
+      "to": "/mag"
+    }
+  ],
+  "sideBanners": [
+    {
+      "title": "اسمبل هوشمند",
+      "text": "قطعات رو خودت انتخاب کن",
+      "to": "/assemble",
+      "color": "from-emerald-600 to-teal-800"
+    },
+    {
+      "title": "توشاپ مگ",
+      "text": "نقد و بررسی و اخبار",
+      "to": "/mag",
+      "color": "from-slate-700 to-slate-900"
+    }
+  ],
+  "promos": [
+    [
+      {
+        "title": "ارسال رایگان",
+        "text": "برای خرید بالای ۳۰۰,۰۰۰ تومان",
+        "color": "from-green-600 to-emerald-800"
+      },
+      {
+        "title": "مشاوره رایگان",
+        "text": "نمیدونی چه سیستمی بخری؟ با ما تماس بگیر",
+        "color": "from-sky-600 to-indigo-800"
+      }
+    ],
+    [
+      {
+        "title": "گارانتی بازگشت",
+        "text": "تا ۷ روز مرجوع کن",
+        "color": "from-amber-500 to-orange-700"
+      },
+      {
+        "title": "تخفیف روزانه",
+        "text": "از تخفیف‌ها باخبر شو",
+        "color": "from-rose-500 to-fuchsia-800"
+      }
+    ]
+  ]
+}
