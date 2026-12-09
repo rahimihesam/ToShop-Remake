@@ -42,7 +42,7 @@ function SearchDialog({ open, onClose }) {
           aria-label="جستجو"
           className="flex-1 bg-transparent px-6 py-4 text-lg focus:outline-none"
         />
-        <button className="bg-yellow-700 px-6 text-white hover:bg-yellow-800" aria-label="جستجو">
+        <button className="bg-orange-600 px-6 text-white hover:bg-orange-700" aria-label="جستجو">
           <Icon name="search" />
         </button>
       </form>
@@ -67,12 +67,12 @@ function Navbar() {
     localStorage.setItem('toshop-theme', dark ? 'dark' : 'light')
   }, [dark])
 
-  const iconBtn = 'relative grid size-10 place-items-center rounded-full text-slate-700 transition hover:bg-yellow-50 hover:text-yellow-700'
+  const iconBtn = 'relative grid size-10 place-items-center rounded-full text-slate-700 transition hover:bg-orange-50 hover:text-orange-700'
 
   return (
     <header className="sticky top-0 z-40 rounded-b-3xl bg-white/95 shadow-md backdrop-blur print:hidden">
       <Container className="flex h-16 items-center gap-4">
-        <Link to="/" className="font-display text-3xl text-yellow-700">
+        <Link to="/" className="font-display text-3xl text-orange-600">
           {site.name}
         </Link>
 
@@ -85,7 +85,7 @@ function Navbar() {
               to={item.to}
               className={({ isActive }) =>
                 `flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold transition ${
-                  isActive ? 'bg-yellow-100 text-yellow-800' : 'text-slate-700 hover:bg-slate-100'
+                  isActive ? 'bg-orange-100 text-orange-800' : 'text-slate-700 hover:bg-slate-100'
                 }`
               }
             >
@@ -115,7 +115,7 @@ function Navbar() {
           </Link>
           {user ? (
             <>
-              <Link to="/dashboard" className={iconBtn} aria-label="داشبورد" title="داشبورد من"><Icon name="user" /></Link>
+              <Link to="/dashboard" className={iconBtn} title={`داشبورد (${user.name})`} aria-label="داشبورد"><Icon name="user" /></Link>
               <button className={iconBtn} onClick={logout} title={`خروج (${user.name})`} aria-label="خروج"><Icon name="logout" /></button>
             </>
           ) : (
@@ -140,7 +140,7 @@ function Footer() {
     <footer className="mt-16 rounded-t-3xl bg-slate-900 text-slate-200 print:hidden">
       <Container className="grid gap-8 py-12 md:grid-cols-3">
         <div>
-          <h2 className={`${col} text-yellow-500`}>{site.name}</h2>
+          <h2 className={`${col} text-orange-400`}>{site.name}</h2>
           <ul className="space-y-3 text-sm">
             <li className="flex gap-2"><Icon name="pin" className="mt-0.5 size-4 shrink-0" />{site.address}</li>
             <li className="flex gap-2"><Icon name="phone" className="size-4 shrink-0" /><a className={link} href={`tel:${site.phone.replace(/\s/g, '')}`} dir="ltr">{site.phone}</a></li>
@@ -175,6 +175,49 @@ export default function Layout() {
   const { pathname } = useLocation()
   useEffect(() => {
     window.scrollTo(0, 0)
+
+    const main = document.querySelector('.app-shell main')
+    if (!main) return
+
+    const cardSelector = [
+      'article',
+      '.dashboard-card',
+      '.rounded-3xl.shadow-md',
+      '.rounded-2xl.shadow-sm',
+      '.rounded-3xl.border',
+      '.rounded-2xl.border',
+      '[class*="card"]',
+    ].join(',')
+
+    let frame = 0
+    const animateCards = () => {
+      const cards = [...main.querySelectorAll(cardSelector)].filter((element) => {
+        // Avoid animating nested elements already contained by another detected card.
+        return !element.parentElement?.closest('.card-enter')
+      })
+      cards.forEach((card, index) => {
+        card.classList.remove('card-enter')
+        card.style.animationDelay = `${Math.min(index, 8) * 65}ms`
+        // Re-add on the next frame so the entrance also runs after client-side navigation.
+        requestAnimationFrame(() => card.classList.add('card-enter'))
+      })
+    }
+
+    frame = requestAnimationFrame(animateCards)
+    const observer = new MutationObserver(() => {
+      // Catch cards rendered asynchronously or after conditional UI updates.
+      const newCards = [...main.querySelectorAll(`${cardSelector}:not(.card-enter)`)]
+      newCards.forEach((card, index) => {
+        card.style.animationDelay = `${Math.min(index, 8) * 65}ms`
+        requestAnimationFrame(() => card.classList.add('card-enter'))
+      })
+    })
+    observer.observe(main, { childList: true, subtree: true })
+
+    return () => {
+      cancelAnimationFrame(frame)
+      observer.disconnect()
+    }
   }, [pathname])
   return (
     <div className="app-shell flex min-h-screen flex-col bg-slate-50 font-sans text-slate-800">

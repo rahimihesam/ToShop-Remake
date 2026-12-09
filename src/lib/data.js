@@ -1,6 +1,10 @@
 // تنها نقطهٔ دسترسی به داده‌ها. به جای بک‌اند، همه‌چیز از فایل‌های JSON در src/data می‌آید.
-import products from '../data/products.json'
-import categories from '../data/categories.json'
+import productData from '../data/products.json'
+import categoryData from '../data/categories.json'
+import { loadJSON } from './format'
+
+const products = loadJSON('toshop-product-overrides', productData)
+const categories = loadJSON('toshop-category-overrides', categoryData)
 import site from '../data/site.json'
 import home from '../data/home.json'
 import assemble from '../data/assemble.json'
@@ -10,9 +14,9 @@ import about from '../data/about.json'
 export { categories, site, home, assemble, mag, about }
 
 export const allProducts = products
-export const shopProducts = products.filter((p) => !p.hidden)
+export const shopProducts = products.filter((p) => !p.hidden && p.active !== false)
 
-export const getProduct = (id) => products.find((p) => p.id === id)
+export const getProduct = (id) => products.find((p) => p.id === id && p.active !== false)
 export const getByTag = (tag, limit) => {
   const list = shopProducts.filter((p) => p.tags.includes(tag))
   return limit ? list.slice(0, limit) : list

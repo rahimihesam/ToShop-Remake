@@ -41,7 +41,7 @@ export default function Shop() {
   const visible = filtered.slice((current - 1) * PAGE_SIZE, current * PAGE_SIZE)
 
   const catBtn = (active) =>
-    `flex w-full items-center justify-between rounded-2xl px-4 py-2.5 text-start font-bold transition ${active ? 'bg-yellow-100 text-yellow-800' : 'hover:bg-slate-100'}`
+    `flex w-full items-center justify-between rounded-2xl px-4 py-2.5 text-start font-bold transition ${active ? 'bg-green-100 text-green-800' : 'hover:bg-slate-100'}`
 
   return (
     <Container className="grid gap-8 py-8 lg:grid-cols-4">
@@ -72,7 +72,7 @@ export default function Shop() {
                       <li key={s}>
                         <button
                           onClick={() => update({ cat: c.id, sub: s })}
-                          className={`w-full rounded-xl px-3 py-1.5 text-start text-sm transition ${sub === s && cat === c.id ? 'font-bold text-yellow-700' : 'text-slate-600 hover:text-yellow-700'}`}
+                          className={`w-full rounded-xl px-3 py-1.5 text-start text-sm transition ${sub === s && cat === c.id ? 'font-bold text-green-700' : 'text-slate-600 hover:text-green-700'}`}
                         >
                           {s}
                         </button>
@@ -96,7 +96,7 @@ export default function Shop() {
             <select
               value={sort}
               onChange={(e) => update({ sort: e.target.value === 'default' ? '' : e.target.value })}
-              className="rounded-full border border-slate-300 bg-white px-4 py-2 focus:outline-none focus:ring-2 focus:ring-yellow-600/30"
+              className="rounded-full border border-slate-300 bg-white px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-600/30"
             >
               <option value="default">پیش‌فرض</option>
               <option value="cheap">ارزان‌ترین</option>
@@ -107,7 +107,7 @@ export default function Shop() {
 
         {visible.length === 0 ? (
           <div className="rounded-3xl bg-white p-12 text-center text-slate-500 shadow-sm">
-            محصولی پیدا نشد. <Link to="/shop" className="font-bold text-yellow-700">دیدن همه محصولات</Link>
+            محصولی پیدا نشد. <Link to="/shop" className="font-bold text-green-700">دیدن همه محصولات</Link>
           </div>
         ) : (
           <div className="grid grid-cols-2 gap-4 md:grid-cols-3">
@@ -124,7 +124,7 @@ export default function Shop() {
                 key={n}
                 onClick={() => update({ page: n === 1 ? '' : String(n) })}
                 aria-current={n === current ? 'page' : undefined}
-                className={`grid size-10 place-items-center rounded-full font-bold transition ${n === current ? 'bg-yellow-700 text-white' : 'bg-white text-slate-700 shadow-sm hover:bg-yellow-50'}`}
+                className={`grid size-10 place-items-center rounded-full font-bold transition ${n === current ? 'bg-green-700 text-white' : 'bg-white text-slate-700 shadow-sm hover:bg-green-50'}`}
               >
                 {num(n)}
               </button>

@@ -5,7 +5,7 @@ export default function Price({ product, size = 'md' }) {
   const main = size === 'lg' ? 'text-2xl' : 'text-base'
   return (
     <div className="flex flex-wrap items-baseline gap-x-2">
-      <span className={`${main} font-bold text-yellow-700`}>{toman(product.price)}</span>
+      <span className={`${main} font-bold text-green-700`}>{toman(product.price)}</span>
       {product.oldPrice && (
         <>
           <span className="text-sm text-slate-400 line-through">{Number(product.oldPrice).toLocaleString('fa-IR')}</span>

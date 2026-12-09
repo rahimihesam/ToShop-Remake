@@ -6,7 +6,7 @@ export default function ProductRow({ products }) {
   const ref = useRef(null)
   const scroll = (dir) => ref.current?.scrollBy({ left: dir * ref.current.clientWidth * 0.8, behavior: 'smooth' })
   const btn =
-    'absolute top-1/2 z-10 grid size-10 -translate-y-1/2 place-items-center rounded-full bg-white text-yellow-800 shadow-md hover:bg-yellow-50'
+    'absolute top-1/2 z-10 grid size-10 -translate-y-1/2 place-items-center rounded-full bg-white text-green-800 shadow-md hover:bg-green-50'
   return (
     <div className="relative">
       <button className={`${btn} -end-3`} onClick={() => scroll(1)} aria-label="قبلی">

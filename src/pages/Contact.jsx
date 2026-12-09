@@ -31,7 +31,7 @@ export default function Contact() {
             ['mail', 'ایمیل', site.email],
           ].map(([icon, label, value]) => (
             <li key={label} className="flex items-center gap-4 rounded-3xl bg-white p-5 shadow-sm">
-              <span className="grid size-12 shrink-0 place-items-center rounded-full bg-yellow-100 text-yellow-700"><Icon name={icon} /></span>
+              <span className="grid size-12 shrink-0 place-items-center rounded-full bg-green-100 text-green-700"><Icon name={icon} /></span>
               <div><p className="text-sm text-slate-500">{label}</p><p className="font-bold" dir="auto">{value}</p></div>
             </li>
           ))}
@@ -45,7 +45,7 @@ export default function Contact() {
           <Field label="موضوع" name="subject" required placeholder="موضوع" />
           <Field label="پیام" name="message" as="textarea" rows={7} required placeholder="پیام" />
           <div className="flex items-center justify-between gap-4">
-            <p className="text-sm text-yellow-700" role="status">{sent && 'پیام شما ثبت شد. ممنون!'}</p>
+            <p className="text-sm text-green-700" role="status">{sent && 'پیام شما ثبت شد. ممنون!'}</p>
             <Button type="submit">ارسال پیام</Button>
           </div>
         </form>

@@ -1,39 +1,67 @@
 @import "tailwindcss";
+
 @theme {
   --font-sans: "Vazirmatn Variable", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Lalezar", "Vazirmatn Variable", sans-serif;
 }
-:root { color-scheme: light; --brand: #facc15; --brand-strong: #eab308; }
+
+:root { color-scheme: light; --brand: #f97316; --brand-strong: #ea580c; --accent: #f97316; }
 html.dark { color-scheme: dark; }
 html { scroll-behavior: smooth; }
-body { margin: 0; min-width: 320px; background: #fff; }
+body { margin: 0; min-width: 320px; }
 button, input, select, textarea { font: inherit; }
 button { cursor: pointer; font-weight: 700; transition-property: color, background-color, border-color, box-shadow, transform, opacity; transition-duration: 180ms; }
-button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #eab308; outline-offset: 2px; }
-/* Global dark palette: near-black surfaces with consistent yellow accents. */
-html.dark body, html.dark .app-shell { background-color: #090909; color: #f5f5f5; }
-html.dark .app-shell { background-color: #090909 !important; }
-html.dark [class~="bg-white"], html.dark [class~="bg-white/95"], html.dark [class~="bg-white/80"] { background-color: #171717 !important; color: #f5f5f5; }
-html.dark [class~="bg-slate-50"] { background-color: #0b0b0b !important; }
-html.dark [class~="bg-slate-100"] { background-color: #222 !important; }
-html.dark [class~="bg-slate-900"] { background-color: #050505 !important; }
-html.dark [class~="bg-slate-800"] { background-color: #111 !important; }
-html.dark [class~="text-slate-900"], html.dark [class~="text-slate-800"], html.dark [class~="text-slate-700"] { color: #f5f5f5 !important; }
-html.dark [class~="text-slate-600"], html.dark [class~="text-slate-500"] { color: #b3b3b3 !important; }
-html.dark [class~="border-slate-100"], html.dark [class~="border-slate-200"], html.dark [class~="border-slate-300"] { border-color: #343434 !important; }
-html.dark [class~="divide-slate-100"] > :not([hidden]) ~ :not([hidden]) { border-color: #343434 !important; }
-html.dark input, html.dark textarea, html.dark select { background-color: #111 !important; color: #f5f5f5 !important; border-color: #444 !important; }
-html.dark input::placeholder, html.dark textarea::placeholder { color: #888; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+/* Light theme: orange + white */
+html:not(.dark) [class~="bg-green-700"], html:not(.dark) [class~="bg-green-800"] { background-color: #f97316 !important; }
+html:not(.dark) [class~="hover:bg-green-800"]:hover { background-color: #ea580c !important; }
+html:not(.dark) [class~="text-green-700"], html:not(.dark) [class~="text-green-800"], html:not(.dark) [class~="text-green-400"] { color: #ea580c !important; }
+html:not(.dark) [class~="bg-green-50"] { background-color: #fff7ed !important; }
+html:not(.dark) [class~="bg-green-100"] { background-color: #ffedd5 !important; }
+html:not(.dark) [class~="border-green-600"] { border-color: #f97316 !important; }
+html:not(.dark) [class~="ring-green-600"] { --tw-ring-color: #f97316 !important; }
+html:not(.dark) [class~="accent-green-700"] { accent-color: #f97316 !important; }
+
+/* Dark theme: near-black + the same orange brand accent. */
+html.dark body, html.dark .app-shell { background-color: #090909; color: #f5f5f4; }
+html.dark [class~="bg-white"], html.dark [class~="bg-white/95"], html.dark [class~="bg-white/80"] { background-color: #171717 !important; }
+html.dark [class~="bg-slate-50"] { background-color: #0d0d0d !important; }
+html.dark [class~="bg-slate-100"] { background-color: #242424 !important; }
+html.dark [class~="bg-green-50"] { background-color: #30200d !important; }
+html.dark [class~="bg-green-100"] { background-color: #49300b !important; }
+html.dark [class~="bg-orange-50"] { background-color: #30200d !important; }
+html.dark [class~="bg-orange-100"] { background-color: #49300b !important; }
+html.dark [class~="text-slate-900"], html.dark [class~="text-slate-800"], html.dark [class~="text-slate-700"] { color: #f5f5f4 !important; }
+html.dark [class~="text-slate-600"], html.dark [class~="text-slate-500"] { color: #b5b5b5 !important; }
+html.dark [class~="border-slate-100"], html.dark [class~="border-slate-200"], html.dark [class~="border-slate-300"] { border-color: #383838 !important; }
+html.dark [class~="divide-slate-100"] > :not([hidden]) ~ :not([hidden]) { border-color: #383838 !important; }
+html.dark input, html.dark textarea, html.dark select { background-color: #202020; color: #fafafa; border-color: #484848; }
+html.dark input::placeholder, html.dark textarea::placeholder { color: #929292; }
 html.dark [class~="hover:bg-slate-100"]:hover { background-color: #292929 !important; }
-html.dark [class~="hover:bg-yellow-50"]:hover { background-color: #332b08 !important; }
-html.dark [class~="text-yellow-700"], html.dark [class~="text-yellow-800"] { color: #facc15 !important; }
-html.dark [class~="bg-yellow-50"] { background-color: #292208 !important; }
-html.dark [class~="bg-yellow-100"] { background-color: #3a3008 !important; }
-[class~="bg-yellow-700"], [class~="bg-yellow-600"] { background-color: #facc15 !important; color: #090909 !important; }
-[class~="hover:bg-yellow-700"]:hover, [class~="hover:bg-yellow-800"]:hover { background-color: #eab308 !important; color: #090909 !important; }
-html.dark [class~="bg-yellow-400"], html.dark [class~="bg-yellow-500"], html.dark [class~="bg-yellow-600"] { background-color: #facc15 !important; color: #090909 !important; }
-html.dark [class~="hover:bg-yellow-700"]:hover, html.dark [class~="hover:bg-yellow-800"]:hover { background-color: #eab308 !important; }
-html.dark .app-shell > header { background-color: rgb(18 18 18 / .96) !important; }
-html.dark footer { background-color: #050505 !important; }
+html.dark [class~="hover:bg-green-50"]:hover, html.dark [class~="hover:bg-orange-50"]:hover { background-color: #3b260f !important; }
+/* Orange remains orange in both themes, including legacy green utility classes. */
+html.dark [class~="text-green-400"], html.dark [class~="text-green-700"], html.dark [class~="text-green-800"], html.dark [class~="text-orange-400"], html.dark [class~="text-orange-500"], html.dark [class~="text-orange-600"], html.dark [class~="text-orange-700"], html.dark [class~="text-orange-800"] { color: #fb923c !important; }
+html.dark [class~="bg-green-700"], html.dark [class~="bg-green-800"], html.dark [class~="bg-orange-600"] { background-color: #f97316 !important; color: #fff !important; }
+html.dark [class~="hover:bg-green-800"]:hover, html.dark [class~="hover:bg-orange-700"]:hover { background-color: #ea580c !important; color: #fff !important; }
+html.dark [class~="bg-green-100"], html.dark [class~="bg-orange-100"] { color: #fdba74 !important; }
+html.dark [class~="bg-amber-50"] { background-color: #30270b !important; color: #fde68a !important; }
+html.dark [class~="text-amber-800"] { color: #fde68a !important; }
+html.dark [class~="shadow-sm"], html.dark [class~="shadow-md"], html.dark [class~="shadow-xl"] { --tw-shadow-color: rgb(0 0 0 / .5); }
+html.dark .app-shell > header { background-color: rgb(23 23 23 / .96); }
+html.dark footer { background-color: #050505; }
 html.dark [class~="bg-black"] { background-color: #000 !important; }
-html.dark .shadow-sm, html.dark .shadow-md, html.dark .shadow-xl { --tw-shadow-color: rgb(0 0 0 / .55); }
+
+/* Card entrance is triggered by the route-aware observer in Layout.jsx. */
+.card-enter {
+  animation: card-enter 620ms cubic-bezier(.2,.75,.25,1) both;
+  will-change: opacity, transform;
+}
+@keyframes card-enter {
+  from { opacity: 0; transform: translateX(34px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

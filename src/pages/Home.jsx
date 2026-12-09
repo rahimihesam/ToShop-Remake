@@ -58,7 +58,7 @@ export default function Home() {
                 <span className="grid aspect-square w-full place-items-center overflow-hidden rounded-3xl border border-slate-200 bg-white p-4 shadow-sm transition group-hover:-translate-y-1 group-hover:shadow-lg">
                   <img src={c.image} alt="" className="size-full object-contain" />
                 </span>
-                <span className="rounded-full bg-yellow-700 px-6 py-2 text-sm font-bold text-white transition group-hover:bg-yellow-800">
+                <span className="rounded-full bg-green-700 px-6 py-2 text-sm font-bold text-white transition group-hover:bg-green-800">
                   {c.name}
                 </span>
               </Link>
